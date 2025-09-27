@@ -1,0 +1,163 @@
+Để bạn dễ nắm vững ngữ pháp tiếng Anh, dưới đây là tổng hợp 6 thì thông dụng, câu điều kiện, câu bị động và mệnh đề quan hệ:
+
+---
+
+## 6 thì thông dụng trong tiếng Anh
+
+Dưới đây là 6 thì cơ bản và được sử dụng rộng rãi nhất trong tiếng Anh, cùng với cấu trúc và ví dụ:
+
+### 1. Thì hiện tại đơn (Present Simple)
+
+* **Dùng để diễn tả:** Thói quen, sự thật hiển nhiên, lịch trình, sự kiện theo thời gian biểu.
+* **Cấu trúc:**
+    * Khẳng định: **S + V(s/es)**
+    * Phủ định: **S + do/does + not + V**
+    * Nghi vấn: **Do/Does + S + V?**
+* **Ví dụ:**
+    * *I **work** every day.* (Tôi làm việc mỗi ngày.)
+    * *The sun **rises** in the East.* (Mặt trời mọc ở phía Đông.)
+
+### 2. Thì hiện tại tiếp diễn (Present Continuous)
+
+* **Dùng để diễn tả:** Hành động đang diễn ra tại thời điểm nói, hành động tạm thời, kế hoạch trong tương lai gần.
+* **Cấu trúc:**
+    * Khẳng định: **S + am/is/are + V-ing**
+    * Phủ định: **S + am/is/are + not + V-ing**
+    * Nghi vấn: **Am/Is/Are + S + V-ing?**
+* **Ví dụ:**
+    * *She **is reading** a book right now.* (Cô ấy đang đọc sách ngay bây giờ.)
+    * *They **are meeting** their friends tomorrow.* (Họ sẽ gặp bạn bè vào ngày mai.)
+
+### 3. Thì hiện tại hoàn thành (Present Perfect)
+
+* **Dùng để diễn tả:** Hành động xảy ra trong quá khứ nhưng còn liên quan đến hiện tại, hoặc kinh nghiệm đã từng xảy ra.
+* **Cấu trúc:**
+    * Khẳng định: **S + has/have + V3/ed**
+    * Phủ định: **S + has/have + not + V3/ed**
+    * Nghi vấn: **Has/Have + S + V3/ed?**
+* **Ví dụ:**
+    * *I **have lived** in Hanoi for five years.* (Tôi đã sống ở Hà Nội được 5 năm.)
+    * *She **has never seen** a panda.* (Cô ấy chưa bao giờ nhìn thấy một con gấu trúc.)
+
+### 4. Thì quá khứ đơn (Past Simple)
+
+* **Dùng để diễn tả:** Hành động đã xảy ra và kết thúc trong quá khứ tại một thời điểm cụ thể.
+* **Cấu trúc:**
+    * Khẳng định: **S + V2/ed**
+    * Phủ định: **S + did + not + V**
+    * Nghi vấn: **Did + S + V?**
+* **Ví dụ:**
+    * *He **went** to the cinema yesterday.* (Anh ấy đã đi xem phim hôm qua.)
+    * *They **didn't finish** their homework.* (Họ đã không hoàn thành bài tập về nhà.)
+
+### 5. Thì quá khứ tiếp diễn (Past Continuous)
+
+* **Dùng để diễn tả:** Hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ, hoặc hai hành động song song trong quá khứ.
+* **Cấu trúc:**
+    * Khẳng định: **S + was/were + V-ing**
+    * Phủ định: **S + was/were + not + V-ing**
+    * Nghi vấn: **Was/Were + S + V-ing?**
+* **Ví dụ:**
+    * *At 8 PM last night, I **was watching** TV.* (Vào 8 giờ tối qua, tôi đang xem TV.)
+    * *While she **was cooking**, he **was reading**.* (Trong khi cô ấy đang nấu ăn, anh ấy đang đọc sách.)
+
+### 6. Thì tương lai đơn (Future Simple)
+
+* **Dùng để diễn tả:** Hành động sẽ xảy ra trong tương lai, quyết định tức thời, lời hứa, dự đoán.
+* **Cấu trúc:**
+    * Khẳng định: **S + will + V**
+    * Phủ định: **S + will + not + V**
+    * Nghi vấn: **Will + S + V?**
+* **Ví dụ:**
+    * *I **will call** you later.* (Tôi sẽ gọi cho bạn sau.)
+    * *It **will rain** tomorrow.* (Trời sẽ mưa vào ngày mai.)
+
+---
+
+## Câu điều kiện (Conditional Sentences)
+
+Câu điều kiện dùng để diễn tả một sự việc có thể xảy ra nếu có một điều kiện nhất định. Có 4 loại câu điều kiện chính:
+
+### 1. Câu điều kiện loại 0 (Zero Conditional)
+
+* **Diễn tả:** Sự thật hiển nhiên, quy luật, thói quen.
+* **Cấu trúc:** **If + S + V (hiện tại đơn), S + V (hiện tại đơn)**
+* **Ví dụ:** *If you **heat** ice, it **melts**.* (Nếu bạn đun nóng đá, nó sẽ tan chảy.)
+
+### 2. Câu điều kiện loại 1 (First Conditional)
+
+* **Diễn tả:** Khả năng có thật trong hiện tại hoặc tương lai.
+* **Cấu trúc:** **If + S + V (hiện tại đơn), S + will + V**
+* **Ví dụ:** *If it **rains** tomorrow, we **will stay** at home.* (Nếu ngày mai trời mưa, chúng ta sẽ ở nhà.)
+
+### 3. Câu điều kiện loại 2 (Second Conditional)
+
+* **Diễn tả:** Điều không có thật ở hiện tại hoặc không thể xảy ra ở hiện tại/tương lai.
+* **Cấu trúc:** **If + S + V (quá khứ đơn), S + would + V** (Lưu ý: "be" dùng "were" cho tất cả các ngôi)
+* **Ví dụ:** *If I **were** rich, I **would travel** the world.* (Nếu tôi giàu, tôi sẽ đi du lịch khắp thế giới.)
+
+### 4. Câu điều kiện loại 3 (Third Conditional)
+
+* **Diễn tả:** Điều không có thật trong quá khứ (hành động đã không xảy ra).
+* **Cấu trúc:** **If + S + had + V3/ed, S + would have + V3/ed**
+* **Ví dụ:** *If I **had studied** harder, I **would have passed** the exam.* (Nếu tôi đã học chăm chỉ hơn, tôi đã đỗ kỳ thi rồi.)
+
+---
+
+## Câu bị động (Passive Voice)
+
+Câu bị động dùng để nhấn mạnh hành động hoặc đối tượng bị tác động bởi hành động, thay vì chủ thể thực hiện hành động.
+
+* **Cấu trúc chung:** **S + be + V3/ed + (by + O)**
+
+Dưới đây là một số ví dụ về câu bị động trong các thì phổ biến:
+
+* **Hiện tại đơn:**
+    * Chủ động: *People **speak** English all over the world.*
+    * Bị động: *English **is spoken** all over the world.* (Tiếng Anh được nói khắp thế giới.)
+* **Quá khứ đơn:**
+    * Chủ động: *He **built** this house in 1990.*
+    * Bị động: *This house **was built** in 1990.* (Ngôi nhà này được xây vào năm 1990.)
+* **Hiện tại hoàn thành:**
+    * Chủ động: *They **have completed** the project.*
+    * Bị động: *The project **has been completed**.* (Dự án đã được hoàn thành.)
+* **Tương lai đơn:**
+    * Chủ động: *Someone **will clean** the room.*
+    * Bị động: *The room **will be cleaned**.* (Căn phòng sẽ được dọn dẹp.)
+
+---
+
+## Mệnh đề quan hệ (Relative Clauses)
+
+Mệnh đề quan hệ (còn gọi là mệnh đề tính ngữ) là một phần của câu dùng để cung cấp thông tin bổ sung về một danh từ, làm cho câu rõ ràng hơn. Mệnh đề quan hệ bắt đầu bằng các đại từ quan hệ (who, whom, which, whose, that) hoặc trạng từ quan hệ (when, where, why).
+
+### 1. Đại từ quan hệ:
+
+* **Who/Whom:** Dùng cho người.
+    * **Who:** Thay thế cho chủ ngữ. *The man **who** lives next door is a doctor.* (Người đàn ông sống cạnh nhà tôi là một bác sĩ.)
+    * **Whom:** Thay thế cho tân ngữ (thường được thay bằng "who" hoặc lược bỏ trong văn nói). *The woman **whom** I met yesterday is very kind.* (Người phụ nữ mà tôi gặp hôm qua rất tốt bụng.)
+* **Which:** Dùng cho vật, con vật.
+    * *The book **which** is on the table is mine.* (Cuốn sách đang ở trên bàn là của tôi.)
+* **That:** Dùng được cho cả người và vật (thường dùng trong mệnh đề quan hệ xác định).
+    * *This is the car **that** I want to buy.* (Đây là chiếc xe mà tôi muốn mua.)
+    * *He is the student **that** won the scholarship.* (Anh ấy là học sinh đã giành được học bổng.)
+* **Whose:** Thay thế cho tính từ sở hữu, dùng cho cả người và vật.
+    * *I know a boy **whose** mother is a teacher.* (Tôi biết một cậu bé mà mẹ cậu ấy là giáo viên.)
+
+### 2. Trạng từ quan hệ:
+
+* **Where:** Thay thế cho nơi chốn.
+    * *This is the house **where** I grew up.* (Đây là ngôi nhà nơi tôi lớn lên.)
+* **When:** Thay thế cho thời gian.
+    * *I remember the day **when** we first met.* (Tôi nhớ cái ngày mà chúng ta gặp nhau lần đầu tiên.)
+* **Why:** Thay thế cho lý do.
+    * *That's the reason **why** he left.* (Đó là lý do tại sao anh ấy rời đi.)
+
+### 3. Hai loại mệnh đề quan hệ:
+
+* **Mệnh đề quan hệ xác định (Defining Relative Clause):** Cung cấp thông tin cần thiết để xác định danh từ. Không có dấu phẩy.
+    * *The student **who studies hard** will pass the exam.* (Học sinh nào học chăm chỉ sẽ đỗ kỳ thi.)
+* **Mệnh đề quan hệ không xác định (Non-defining Relative Clause):** Cung cấp thông tin bổ sung, không cần thiết để xác định danh từ. Luôn có dấu phẩy.
+    * *Mr. Smith, **who is my teacher**, is very kind.* (Ông Smith, người là giáo viên của tôi, rất tốt bụng.)
+
+Hy vọng những giải thích này sẽ giúp bạn hiểu rõ hơn về các cấu trúc ngữ pháp quan trọng này trong tiếng Anh! Bạn muốn tìm hiểu sâu hơn về phần nào không?
